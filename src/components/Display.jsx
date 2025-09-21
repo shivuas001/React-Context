@@ -1,9 +1,12 @@
-import React from 'react'
+import React, { useContext } from 'react'
+import CounterContext from '../context/CounterContext'
 
 const Display = () => {
+
+  const { count } = useContext(CounterContext);
   return (
     <>
-    <h1>Display</h1>
+    <h1>count is { count } </h1>
     </>
   )
 }

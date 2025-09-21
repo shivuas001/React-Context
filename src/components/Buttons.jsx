@@ -1,9 +1,13 @@
-import React from 'react'
+import React, { useContext } from 'react'
+import CounterContext from '../context/CounterContext'
 
 const Buttons = () => {
+
+  const {increase, decrease} = useContext(CounterContext);
   return (
     <>
-    <h1>Button</h1>
+     <button onClick={increase}>Increase</button>
+     <button onClick={decrease}>Decrease</button>
     </>
   )
 }

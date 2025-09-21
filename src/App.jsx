@@ -1,17 +1,17 @@
 import React from 'react'
 import Display from './components/Display'
 import Buttons from './components/Buttons'
-import CounterContext from './context/CounterContext'
+import CounterContextProvider from './context/CounterContextProvider'
 
 const App = () => {
   return (
     <>
     <h1>Counter App</h1>
-
-    <CounterContext.Provider>
+    
+    <CounterContextProvider>
       <Display />
       <Buttons />
-    </CounterContext.Provider>
+    </CounterContextProvider>
     </>
   )
 }
